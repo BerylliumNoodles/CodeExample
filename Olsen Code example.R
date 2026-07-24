@@ -109,7 +109,6 @@ FA_exp1Graph              # calls graph # set pixels for printing 550 x 550
 data.file = file.choose() # CodeEx_CRP.xlsx file needed
 
 CRP = readxl::read_xlsx(data.file, sheet="CRP")
-save(CRP,file="CRP.csv")
 lag2 <- c((-4),(-3),(-2),(-1),0,1,2,3,4)
 CRPerror = readxl::read_xlsx(data.file, sheet="CRPError")
 pd <- position_dodge(0.4) # move them .05 to the left and right
